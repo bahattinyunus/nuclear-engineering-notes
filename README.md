@@ -1,5 +1,9 @@
 
 # Nükleer Mühendislik Notları ⚛️
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![CI](https://github.com/arch-yunus/nukleer-muhendislik-notlari/actions/workflows/ci.yml/badge.svg?branch=main) ![Release](https://img.shields.io/github/v/release/arch-yunus/nukleer-muhendislik-notlari)
 
 Bu depo (`nukleer-muhendislik-notlari`), nükleer enerji mühendisliğinin temel kavramlarını, reaktör sistem mimarilerini, nükleer güvenlik felsefelerini ve ileri teknoloji nükleer konseptleri bir araya getiren kapsamlı, açık kaynaklı bir eğitim ve araştırma dokümantasyonudur.
